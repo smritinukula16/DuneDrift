@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae075fab9b5ed4d81b06eeb39ef006f8, type: 3}
+  m_Name: DesertAtmosphere
+  m_EditorClassIdentifier: DuneDrift.Runtime::DuneDrift.Visuals.AtmosphereProfile
+  keys:
+  - name: Golden Sunset
+    time: 0
+    palette:
+      skyTop: {r: 0.42, g: 0.36, b: 0.62, a: 1}
+      skyUpper: {r: 0.94, g: 0.6, b: 0.5, a: 1}
+      skyHorizon: {r: 1, g: 0.84, b: 0.58, a: 1}
+      sunColor: {r: 1, g: 0.95, b: 0.74, a: 1}
+      sunGlow: {r: 1, g: 0.8, b: 0.5, a: 0.65}
+      sunHeight: 0.57
+      moonHeight: 1.15
+      moonAlpha: 0
+      starAlpha: 0
+      haze: {r: 1, g: 0.8, b: 0.62, a: 1}
+      farLayer: {r: 0.9, g: 0.62, b: 0.58, a: 1}
+      midLayer: {r: 0.74, g: 0.46, b: 0.47, a: 1}
+      nearLayer: {r: 0.56, g: 0.32, b: 0.33, a: 1}
+      foregroundLayer: {r: 0.2, g: 0.11, b: 0.11, a: 1}
+      worldLight: {r: 1, g: 0.95, b: 0.88, a: 1}
+      worldLightIntensity: 1
+      characterLight: {r: 1, g: 1, b: 1, a: 1}
+      characterLightIntensity: 1
+      motes: {r: 1, g: 0.92, b: 0.72, a: 0.45}
+  - name: Orange Dusk
+    time: 0.25
+    palette:
+      skyTop: {r: 0.33, g: 0.24, b: 0.46, a: 1}
+      skyUpper: {r: 0.88, g: 0.44, b: 0.4, a: 1}
+      skyHorizon: {r: 1, g: 0.63, b: 0.36, a: 1}
+      sunColor: {r: 1, g: 0.8, b: 0.52, a: 1}
+      sunGlow: {r: 1, g: 0.58, b: 0.34, a: 0.7}
+      sunHeight: 0.43
+      moonHeight: 1
+      moonAlpha: 0
+      starAlpha: 0.06
+      haze: {r: 0.98, g: 0.62, b: 0.47, a: 1}
+      farLayer: {r: 0.82, g: 0.48, b: 0.48, a: 1}
+      midLayer: {r: 0.64, g: 0.35, b: 0.41, a: 1}
+      nearLayer: {r: 0.46, g: 0.25, b: 0.31, a: 1}
+      foregroundLayer: {r: 0.15, g: 0.07, b: 0.09, a: 1}
+      worldLight: {r: 1, g: 0.8, b: 0.68, a: 1}
+      worldLightIntensity: 0.95
+      characterLight: {r: 1, g: 0.93, b: 0.88, a: 1}
+      characterLightIntensity: 1
+      motes: {r: 1, g: 0.8, b: 0.6, a: 0.45}
+  - name: Purple Twilight
+    time: 0.5
+    palette:
+      skyTop: {r: 0.16, g: 0.14, b: 0.34, a: 1}
+      skyUpper: {r: 0.44, g: 0.3, b: 0.53, a: 1}
+      skyHorizon: {r: 0.88, g: 0.52, b: 0.57, a: 1}
+      sunColor: {r: 1, g: 0.64, b: 0.54, a: 1}
+      sunGlow: {r: 0.95, g: 0.48, b: 0.5, a: 0.45}
+      sunHeight: 0.3
+      moonHeight: 0.74
+      moonAlpha: 0.55
+      starAlpha: 0.5
+      haze: {r: 0.64, g: 0.43, b: 0.57, a: 1}
+      farLayer: {r: 0.52, g: 0.37, b: 0.54, a: 1}
+      midLayer: {r: 0.39, g: 0.27, b: 0.44, a: 1}
+      nearLayer: {r: 0.28, g: 0.19, b: 0.32, a: 1}
+      foregroundLayer: {r: 0.09, g: 0.06, b: 0.11, a: 1}
+      worldLight: {r: 0.7, g: 0.58, b: 0.84, a: 1}
+      worldLightIntensity: 0.82
+      characterLight: {r: 0.92, g: 0.86, b: 0.98, a: 1}
+      characterLightIntensity: 1
+      motes: {r: 1, g: 0.75, b: 0.85, a: 0.5}
+  - name: Deep Blue Night
+    time: 0.75
+    palette:
+      skyTop: {r: 0.03, g: 0.04, b: 0.13, a: 1}
+      skyUpper: {r: 0.08, g: 0.11, b: 0.27, a: 1}
+      skyHorizon: {r: 0.22, g: 0.25, b: 0.44, a: 1}
+      sunColor: {r: 0.8, g: 0.5, b: 0.4, a: 1}
+      sunGlow: {r: 0.4, g: 0.3, b: 0.5, a: 0}
+      sunHeight: -0.35
+      moonHeight: 0.8
+      moonAlpha: 1
+      starAlpha: 1
+      haze: {r: 0.2, g: 0.23, b: 0.4, a: 1}
+      farLayer: {r: 0.18, g: 0.2, b: 0.36, a: 1}
+      midLayer: {r: 0.13, g: 0.14, b: 0.28, a: 1}
+      nearLayer: {r: 0.09, g: 0.1, b: 0.21, a: 1}
+      foregroundLayer: {r: 0.03, g: 0.03, b: 0.07, a: 1}
+      worldLight: {r: 0.2, g: 0.28, b: 0.78, a: 1}
+      worldLightIntensity: 0.5
+      characterLight: {r: 0.78, g: 0.84, b: 1, a: 1}
+      characterLightIntensity: 1
+      motes: {r: 0.7, g: 0.88, b: 1, a: 0.55}

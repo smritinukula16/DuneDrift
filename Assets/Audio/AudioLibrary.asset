@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4177cd39ad23342e2ad4a887284a98de, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: DuneDrift.Runtime::DuneDrift.Audio.AudioLibrary
+  music: {fileID: 8300000, guid: 2d78e79cf3b1948a7ba32b11e9a40568, type: 3}
+  sandAmbience: {fileID: 8300000, guid: 34a77cf4f91bc4cf6824f4eb90e2658e, type: 3}
+  windAmbience: {fileID: 8300000, guid: 15ab89ee0c09b4d87b31cfebe40daeaa, type: 3}
+  jump: {fileID: 8300000, guid: 7af5138289a3c41d3a959a58c3ce2ce7, type: 3}
+  land: {fileID: 8300000, guid: fda2b49ea3efd44e4886604c9666872d, type: 3}
+  coin: {fileID: 8300000, guid: d5a263f113de84947bb97ae47be27221, type: 3}
+  trick: {fileID: 8300000, guid: de8c0e28fb3b546619b2bb426160c032, type: 3}
+  crash: {fileID: 8300000, guid: 3c76b8ea9a22544d1bc61e1f2a37d2cb, type: 3}
+  button: {fileID: 8300000, guid: 98ca1d91690ad469cad76a63f8b39bf9, type: 3}
+  musicVolume: 0.5
+  sfxVolume: 0.85
+  sandVolume: 0.35
+  windVolume: 0.25

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20ad8556fffb54086ae02ff176da590a, type: 3}
+  m_Name: BasicRollingSlope
+  m_EditorClassIdentifier: DuneDrift.Runtime::DuneDrift.World.RollingSlopeProfile
+  downhillGradient: 0.2
+  baseHeight: 0
+  waveFadeInDistance: 30
+  waves:
+  - amplitude: 5
+    wavelength: 90
+    phase: 0
+  - amplitude: 1.2
+    wavelength: 31
+    phase: 1.3

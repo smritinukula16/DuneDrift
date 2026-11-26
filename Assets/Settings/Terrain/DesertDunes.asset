@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d37dc91179a62415ba73b7e74fe77ae2, type: 3}
+  m_Name: DesertDunes
+  m_EditorClassIdentifier: DuneDrift.Runtime::DuneDrift.World.DuneProfile
+  seed: 12345
+  randomSeedEachRun: 1
+  downhillGradient: 0.16
+  baseHeight: 0
+  calmStartDistance: 25
+  cellWidth: 24
+  positionJitter: 0.2
+  amplitudeRange: {x: 1, y: 3}
+  leeSharpness: 1.35
+  maxDuneSlope: 0.8
+  rippleAmplitude: 0.18
+  rippleWavelength: 7
